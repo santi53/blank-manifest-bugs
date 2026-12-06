@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in the game is broken or wrong.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: It's on the title screen, for example 0.14.8.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Windows or Linux
+      options: [Windows, Linux]
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Solo or online
+      options: [Solo, Online]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Add a screenshot if you can.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "This page is public: please don't post invite codes or server addresses."
